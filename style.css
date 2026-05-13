@@ -1,0 +1,174 @@
+/* Background gradient + centering */
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000000, #ffffff);
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.5s ease;
+}
+
+/* Glass-effect container */
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.15);
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 420px;
+  color: #fff;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.container h1 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.container h1 span {
+  color: #000000;
+}
+
+.input-area input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* Option controls */
+.options {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.option label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.option input[type="color"],
+.option input[type="range"] {
+  cursor: pointer;
+}
+
+#sizeValue {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Buttons */
+.button-row {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+button.primary {
+  background: linear-gradient(135deg, #fdfdfd, #000000);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.35);
+}
+
+/* Loader dots */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.loader {
+  width: 12px;
+  height: 12px;
+  background-color: #000000;
+  border-radius: 50%;
+  animation: bounce 0.8s infinite alternate;
+}
+
+.loader:nth-child(2) { animation-delay: 0.2s; }
+.loader:nth-child(3) { animation-delay: 0.4s; }
+.loader:nth-child(4) { animation-delay: 0.6s; }
+
+@keyframes bounce {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-12px); opacity: 0.5; }
+}
+
+/* QR code */
+#qrcode {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* History section */
+#history {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.history-item {
+  background: rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.history-item:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* Dark mode */
+.dark {
+  background: linear-gradient(135deg, #0a0a0a, #232323);
+}
+
+.dark .container {
+  background: rgba(40, 40, 40, 0.8);
+  color: #eee;
+}
+
+.dark input {
+  background: rgba(255,255,255,0.1);
+  color: #eee;
+}
